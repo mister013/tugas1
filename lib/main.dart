@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'pricing_card.dart';
 
 void main() {
   runApp(const MyApp());
@@ -15,12 +16,7 @@ class MyApp extends StatelessWidget {
         appBar: AppBar(
           title: const Text('Pertemuan 1'),
         ),
-        body: const Center(
-          child: Text(
-            'Hello World',
-            style: TextStyle(fontSize: 24),
-          ),
-        ),
+        body: PricingCard(),
       ),
     );
   }
